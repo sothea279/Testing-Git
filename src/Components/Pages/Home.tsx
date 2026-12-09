@@ -1,3 +1,4 @@
+import Section from "./Section.tsx";
 
 function Home (){
     return(
@@ -50,6 +51,8 @@ function Home (){
                     </div>
                 </div>
             </div>
+            
+            <Section/>
         </>
     )
 
