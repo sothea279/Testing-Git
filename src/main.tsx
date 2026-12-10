@@ -8,6 +8,7 @@ import Home from "./Components/Pages/Home.tsx";
 import Section from "./Components/Pages/Section.tsx";
 import About from "./Components/Pages/About.tsx";
 import Nav from './Components/Pages/Nav.tsx'
+import Footer from "./Components/Pages/Footer.tsx";
 
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
@@ -19,6 +20,7 @@ createRoot(document.getElementById('root')!).render(
    <HeroSection />
     <About />
     <Nav />
+        <Footer />
 
-  </StrictMode>,
+  </StrictMode>
 )
