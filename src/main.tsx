@@ -4,12 +4,15 @@ import './index.css'
 import App from './App.tsx'
 import Login from './Components/Pages/Login.tsx'
 import Nav from './Components/Pages/Nav.tsx'
+import Home from './Components/Pages/Home.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
 
     {/* <App /> */}
     <Login/>
+    <Home/>
+    <section/>
    <Nav/>
 
   </StrictMode>,
