@@ -14,7 +14,6 @@ import SectionPage from "./Components/Pages/HeroSectionPage.tsx";
 import Banner from './Components/Pages/Banner.tsx'
 import Article from "./Components/Pages/Article.tsx";
 import PageSection from './Components/Pages/SectionPage.tsx'
-import CardComponent from './Components/Pages/CardComponent.tsx'
 
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
@@ -30,8 +29,9 @@ createRoot(document.getElementById('root')!).render(
         <Footer />
         <SectionPage/>
         <Banner />
-        <Article/>
-        <PageSection/>
+        <Article />
+        <PageSection />
+        <FormLogin/>
         <CardComponent />
 
   </StrictMode>
