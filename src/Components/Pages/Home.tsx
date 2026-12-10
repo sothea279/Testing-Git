@@ -1,4 +1,5 @@
 import Section from "./Section.tsx";
+import HeroSection from "./HeroSection.tsx";
 
 function Home (){
     return(
@@ -52,6 +53,7 @@ function Home (){
                 </div>
             </div>
             
+            <HeroSection/>
             <Section/>
         </>
     )
