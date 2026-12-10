@@ -5,6 +5,7 @@ import App from './App.tsx'
 import Login from './Components/Pages/Login.tsx'
 import Nav from './Components/Pages/Nav.tsx'
 import Home from './Components/Pages/Home.tsx'
+import Pricing from './Components/Pages/Pricing.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -14,6 +15,7 @@ createRoot(document.getElementById('root')!).render(
     <Home/>
     <section/>
    <Nav/>
+   <Pricing/>
 
   </StrictMode>,
 )
