@@ -11,6 +11,7 @@ import Nav from './Components/Pages/Nav.tsx'
 import Cards from './Components/Pages/Cards.tsx'
 import Footer from "./Components/Pages/Footer.tsx";
 import SectionPage from "./Components/Pages/HeroSectionPage.tsx";
+import Banner from './Components/Pages/Banner.tsx'
 
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
@@ -25,6 +26,7 @@ createRoot(document.getElementById('root')!).render(
     <Cards />
         <Footer />
         <SectionPage/>
+        <Banner />
 
   </StrictMode>
 )
