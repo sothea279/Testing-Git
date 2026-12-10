@@ -199,7 +199,7 @@ function section () {
                                 </div>
                             </div>
 
-                            {/* Content */}
+                           
                             <div className="relative z-10 mt-12">
                                 <h3 className="text-xl font-bold text-slate-900 mb-2">
                                     Cross-Chain Ready
@@ -210,7 +210,7 @@ function section () {
                             </div>
                         </div>
 
-                        {/* CARD 4: Uptime Infrastructure */}
+                       
                         <div className="group relative bg-white border border-slate-100 rounded-[2rem] p-8 md:p-10 shadow-[0_4px_20px_-10px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(255,45,85,0.15)] transition-all duration-300 overflow-hidden min-h-[360px] flex flex-col justify-end">
 
                             {/* Illustration Area */}
