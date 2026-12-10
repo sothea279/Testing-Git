@@ -11,14 +11,12 @@ import About from "./Components/Pages/About.tsx";
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
 
-        {/* <App /> */}
-        
-        <Login/>
-        <Home/>
-        <section/>
-        <Nav/>
-        <About/>
-       
+    {/* <App /> */}
+    <Login/>
+    <Home/>
+    <section/>
+   <Nav/>
+   <Pricing/>
 
-    </StrictMode>,
+  </StrictMode>,
 )
