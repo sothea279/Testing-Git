@@ -16,7 +16,7 @@ createRoot(document.getElementById('root')!).render(
     {/* <App /> */}
     <Login/>
     <Home/>
-    <Section/>
+    <section/>
    <HeroSection />
     <About />
     <Nav />
