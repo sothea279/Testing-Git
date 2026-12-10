@@ -3,12 +3,18 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import Login from './Components/Pages/Login.tsx'
+import HeroSection from "./Components/Pages/HeroSection.tsx";
+import Home from "./Components/Pages/Home.tsx";
+import Section from "./Components/Pages/Section.tsx";
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
+    <StrictMode>
 
-    {/* <App /> */}
-    <Login/>
-    
-  </StrictMode>,
+        {/* <App /> */}
+        <Login/>
+        <Home/>
+        <section/>
+        <Nav/>
+
+    </StrictMode>,
 )
